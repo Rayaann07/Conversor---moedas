@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="conversor-card">
+            <h1>💱 Conversor de Moedas</h1>
+            
+            <div class="input-group">
+                <label for="valor">Valor:</label>
+                <input 
+                    type="number" 
+                    id="valor" 
+                    placeholder="Digite o valor" 
+                    value="1"
+                    min="0"
+                    step="0.01"
+                >
+            </div>
+
+            <div class="moedas-container">
+                <div class="moeda-group">
+                    <label for="moeda-origem">De:</label>
+                    <select id="moeda-origem">
+                        <option value="USD">USD - Dólar Americano</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="GBP">GBP - Libra Esterlina</option>
+                        <option value="JPY">JPY - Iene Japonês</option>
+                        <option value="BRL">BRL - Real Brasileiro</option>
+                        <option value="AUD">AUD - Dólar Australiano</option>
+                        <option value="CAD">CAD - Dólar Canadense</option>
+                        <option value="CHF">CHF - Franco Suíço</option>
+                    </select>
+                </div>
+
+                <button id="btn-inverter" class="btn-inverter" title="Inverter moedas">
+                    ⇄
+                </button>
+
+                <div class="moeda-group">
+                    <label for="moeda-destino">Para:</label>
+                    <select id="moeda-destino">
+                        <option value="BRL">BRL - Real Brasileiro</option>
+                        <option value="USD">USD - Dólar Americano</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="GBP">GBP - Libra Esterlina</option>
+                        <option value="JPY">JPY - Iene Japonês</option>
+                        <option value="AUD">AUD - Dólar Australiano</option>
+                        <option value="CAD">CAD - Dólar Canadense</option>
+                        <option value="CHF">CHF - Franco Suíço</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="resultado">
+                <p id="texto-resultado">
+                    <span id="valor-origem">1</span>
+                    <span id="moeda-origem-texto">USD</span> = 
+                    <span id="valor-convertido">0</span>
+                    <span id="moeda-destino-texto">BRL</span>
+                </p>
+                <p class="taxa" id="taxa-info">Atualizando taxa de câmbio...</p>
+            </div>
+
+            <button id="btn-copiar" class="btn-copiar">Copiar Resultado</button>
+
+            <p class="info">💡 Taxas de câmbio atualizadas em tempo real</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
